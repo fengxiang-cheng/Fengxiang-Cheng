@@ -97,3 +97,22 @@ A.thumbnail:hover {
 .inbox {
 	PADDING-BOTTOM: 7px; MARGIN-TOP: 5px
 }
+
+.academic-service th,
+.academic-service td {
+  padding: 6px 12px;
+  line-height: 1.4;
+  text-align: left;
+  vertical-align: top;
+}
+.academic-service th {
+  width: 145px;
+  background-color: #e2eff9;
+  color: #233d54;
+}
+.academic-service tbody + tbody {
+  border-top: 5px solid white;
+}
+.academic-service tr + tr td {
+  border-top: 1px solid #dfeaf1;
+}
